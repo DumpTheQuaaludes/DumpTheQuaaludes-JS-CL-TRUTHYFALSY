@@ -40,10 +40,14 @@ r10.innerText = isTruthyOrFalsy(undefined);
  * @param value
  */
 function isTruthyOrFalsy(value){
-    if(value){
-
-    }else{
-
+    if(value)
+    {
+        return true;
+    }
+    
+    else
+    {
+        return false;
     }
 }
 
